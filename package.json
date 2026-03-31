@@ -32,9 +32,22 @@
     "access": "public"
   },
   "keywords": [
-    "mcp", "mcp-server", "model-context-protocol", "modelcontextprotocol",
-    "claude", "ai", "llm", "anthropic", "cursor", "ai-tools", "ai-agent",
-    "russian-api", "calltouch", "call-tracking", "analytics", "calls"
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "claude",
+    "ai",
+    "llm",
+    "anthropic",
+    "cursor",
+    "ai-tools",
+    "ai-agent",
+    "russian-api",
+    "calltouch",
+    "call-tracking",
+    "analytics",
+    "calls"
   ],
   "license": "MIT",
   "repository": {
@@ -42,5 +55,6 @@
     "url": "https://github.com/theYahia/calltouch-mcp.git"
   },
   "homepage": "https://github.com/theYahia/calltouch-mcp#readme",
-  "author": "theYahia (https://github.com/theYahia)"
+  "author": "theYahia (https://github.com/theYahia)",
+  "mcpName": "io.github.theYahia/calltouch-mcp"
 }
