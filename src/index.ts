@@ -10,7 +10,7 @@ import { getLeadsSchema, handleGetLeads } from "./tools/leads.js";
 import { getSourcesSchema, handleGetSources } from "./tools/sources.js";
 import { getTagsSchema, handleGetTags } from "./tools/tags.js";
 
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 
 export function createMcpServer(): McpServer {
   const server = new McpServer({
