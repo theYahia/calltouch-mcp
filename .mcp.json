@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "calltouch": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@theyahia/calltouch-mcp"
+      ],
+      "env": {
+        "CALLTOUCH_TOKEN": "YOUR_TOKEN",
+        "CALLTOUCH_SITE_ID": "YOUR_SITE_ID"
+      }
+    }
+  }
+}
