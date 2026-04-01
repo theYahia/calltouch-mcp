@@ -1,7 +1,7 @@
 {
   "name": "@theyahia/calltouch-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for Calltouch API — call tracking, call statistics. Token auth.",
+  "version": "1.2.1",
+  "description": "MCP server for Calltouch — call tracking, attribution analytics (Russia)",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -32,9 +32,25 @@
     "access": "public"
   },
   "keywords": [
-    "mcp", "mcp-server", "model-context-protocol", "modelcontextprotocol",
-    "claude", "ai", "llm", "anthropic", "cursor", "ai-tools", "ai-agent",
-    "russian-api", "calltouch", "call-tracking", "analytics", "calls"
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "claude",
+    "ai",
+    "llm",
+    "anthropic",
+    "cursor",
+    "ai-tools",
+    "ai-agent",
+    "russian-api",
+    "calltouch",
+    "call-tracking",
+    "analytics",
+    "calls",
+    "api",
+    "typescript",
+    "marketing"
   ],
   "license": "MIT",
   "repository": {
