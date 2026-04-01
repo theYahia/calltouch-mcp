@@ -1,7 +1,7 @@
 {
   "name": "@theyahia/calltouch-mcp",
   "version": "1.2.0",
-  "description": "MCP server for Calltouch API — call tracking, leads, sources, tags, statistics. Token auth. Stdio + Streamable HTTP.",
+  "description": "MCP server for Calltouch — call tracking, attribution analytics (Russia)",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -55,7 +55,10 @@
     "calls",
     "leads",
     "sources",
-    "tags"
+    "tags",
+    "api",
+    "typescript",
+    "marketing"
   ],
   "license": "MIT",
   "repository": {
