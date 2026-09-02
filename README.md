@@ -1,6 +1,6 @@
-# @theyahia/calltouch-mcp
+# Calltouch MCP — коллтрекинг и звонки с рекламы в диалоге с нейросетью
 
-MCP-сервер для API Calltouch — коллтрекинг, звонки, лиды, источники, теги, статистика. Stdio + Streamable HTTP.
+Если вы искали, как спросить у ИИ, сколько звонков пришло с рекламы за сегодня, найти пропущенные обращения или свести источники трафика со звонками без выгрузок — это оно. **5 инструментов + 2 скилла** поверх API Calltouch: звонки с UTM-разметкой, агрегированная статистика, лиды, источники и теги. Stdio + Streamable HTTP.
 
 [![npm](https://img.shields.io/npm/v/@theyahia/calltouch-mcp)](https://www.npmjs.com/package/@theyahia/calltouch-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -101,3 +101,4 @@ Calltouch предлагает реферальную программу: **15% 
 ## Лицензия
 
 MIT
+
