@@ -1,3 +1,17 @@
+> ## 🗄 Репозиторий заархивирован
+>
+> Разработка переехала в **[theYahia/WWmcp](https://github.com/theYahia/WWmcp)** — монорепозиторий MCP-серверов для незападных API: СНГ, MENA, Африка, LATAM, Юго-Восточная Азия. Общее ядро `@theyahia/mcp-core`, единый CI, единый релизный конвейер.
+>
+> Актуальная версия того, что лежало здесь: [`servers/calltouch/`](https://github.com/theYahia/WWmcp/tree/main/servers/calltouch)
+>
+> Пакет в npm прежний — [`@theyahia/calltouch-mcp`](https://www.npmjs.com/package/@theyahia/calltouch-mcp), ставится и работает как раньше.
+> Здесь больше ничего не обновляется. Задачи и pull request'ы — в WWmcp.
+>
+> **Archived — development moved to [theYahia/WWmcp](https://github.com/theYahia/WWmcp),** a monorepo of MCP servers for non-Western APIs.
+> The current version of this package now lives at [`servers/calltouch/`](https://github.com/theYahia/WWmcp/tree/main/servers/calltouch).
+> The npm package [`@theyahia/calltouch-mcp`](https://www.npmjs.com/package/@theyahia/calltouch-mcp) is unchanged.
+> Please open issues and pull requests there.
+
 # Calltouch MCP — коллтрекинг и звонки с рекламы в диалоге с нейросетью
 
 Если вы искали, как спросить у ИИ, сколько звонков пришло с рекламы за сегодня, найти пропущенные обращения или свести источники трафика со звонками без выгрузок — это оно. **5 инструментов + 2 скилла** поверх API Calltouch: звонки с UTM-разметкой, агрегированная статистика, лиды, источники и теги. Stdio + Streamable HTTP.
